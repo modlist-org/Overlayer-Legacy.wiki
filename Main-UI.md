@@ -92,10 +92,6 @@ Text entries can be reordered by **dragging the `-==-` handle** next to each ite
 
 ## Version
 
-Version information displayed in the interface is retrieved directly from the **GitHub repository**.
-
-The system checks the repository to determine the latest available versions and displays them in the UI.
-
 | Type | Description |
 |---|---|
 | **Stable Version** | The latest officially released stable version. |
