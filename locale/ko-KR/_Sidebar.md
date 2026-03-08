@@ -18,4 +18,4 @@
 - [텍스트 설정](Text-Config-ko-KR)
 
 # [태그](Tags-ko-KR)
-* [판정 태그](Tags-Hit-ko-KR)
+* [히트 태그](Tags-Hit-ko-KR)
