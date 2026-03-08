@@ -6,8 +6,6 @@
 
 This section describes the configuration settings and text management tools available in the **Overlayer** interface.
 
----
-
 ## Localization
 
 Users can switch between language packs to localize the interface.
@@ -19,8 +17,6 @@ Users can switch between language packs to localize the interface.
 
 > [!NOTE]
 > **Reload Language Pack** is especially useful when creating or editing translations because changes can be applied immediately.
-
----
 
 ## Text Management
 
@@ -34,8 +30,6 @@ Text management tools allow users to create and organize overlay text elements.
 
 > [!TIP]
 > Exported text configurations can be shared or backed up and later reloaded using **Import Text**.
-
----
 
 ## Extra Menu
 
@@ -61,8 +55,6 @@ The **Extra Menu** provides additional interface and behavior settings for the m
 > [!IMPORTANT]
 > Some options affect UI behavior and may require the interface to refresh or reload to fully apply.
 
----
-
 ## Text List
 
 This section displays all created text objects and allows them to be managed directly from the interface.
@@ -75,8 +67,6 @@ This section displays all created text objects and allows them to be managed dir
 | **Delete (✖)** | Removes the text. Holding **Shift** while clicking deletes it immediately without confirmation. |
 | **Text Name / Preview** | The list can display either the configured **text name** or a **preview of the displayed text**, depending on settings. |
 
----
-
 ### Preview Behavior
 
 | Case | Display |
@@ -88,8 +78,6 @@ This section displays all created text objects and allows them to be managed dir
 > [!NOTE]
 > When **Display Text mode** is enabled, the preview shows the actual rendered text (rich tags removed for readability).
 
----
-
 ### Reordering
 
 Text entries can be reordered by **dragging the `-==-` handle** next to each item.
@@ -97,16 +85,12 @@ Text entries can be reordered by **dragging the `-==-` handle** next to each ite
 > [!TIP]
 > Reordering changes the **rendering order** of overlay texts.
 
----
-
 ## Social & Support
 
 | Platform | Description |
 |---|---|
 | **Discord** | Join the community for support, discussion, and updates. |
 | **GitHub** | Access the source code, report bugs, or contribute to the project. |
-
----
 
 ## Version
 
