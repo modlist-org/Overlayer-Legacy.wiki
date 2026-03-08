@@ -72,6 +72,10 @@ A visual alignment selector is also available for quickly choosing the desired a
 | **Playing Text** | The text displayed while the game is actively playing. |
 | **Not Playing Text** | The text displayed when the game is paused or not playing. |
 
+> [!NOTE]  
+> Tags can be used within the text fields to display dynamic game information.  
+> Some tags only work while the game is actively playing.
+
 > [!TIP]
 > Undo(Ctrl+Z) and redo (Ctrl+Y/Ctrl+Shift+Z) are supported, and the tag list can be accessed from the buttons at the top of the editor.
 
