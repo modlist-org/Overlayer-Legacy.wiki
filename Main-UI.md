@@ -39,8 +39,8 @@ The **Extra Menu** provides additional interface and behavior settings for the m
 |---|---|
 | **Disable Logo** | Enables or disables the main logo displayed in the UI. |
 | **Change Font** | Allows the in-game font to be customized. |
-| **Auto Update** | Enables automatic update checking. |
-| **Allow Beta Version** | Allows beta versions to be included in update checks. |
+| **Auto Update** | Automatically downloads and installs updates when a new version is available. |
+| **Allow Beta Version** | Allows beta versions to be included in automatic updates. |
 | **Tooltip** | Enables tooltip display within the interface. |
 | **Legacy Theme** | Uses the default Unity **ImGUI** interface style instead of the custom theme. |
 | **Show True Auto Judgment** | Displays the actual judgment results when using Auto. |
