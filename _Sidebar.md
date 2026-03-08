@@ -17,3 +17,7 @@
 * [Overlayer](Home)
 * [Main UI](Main-UI)
 * [Text Config](Text-Config)
+
+# Tags
+* [Tags Overview](Tags)
+* [Hit Tags](Tags-Hit)
