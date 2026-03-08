@@ -13,12 +13,9 @@
   </tr>
 </table>
 
-# 기본
-- [오버레이어](Home-ko-KR)
+# 오버레이어(Home-ko-KR)
 - [기본 화면](Main-UI-ko-KR)
 - [텍스트 설정](Text-Config-ko-KR)
 
-# 태그
-* [태그 개요](Tags-ko-KR)
-## 태그 목록
+# 태그(Tags-ko-KR)
 * [판정 태그](Tags-Hit-ko-KR)
