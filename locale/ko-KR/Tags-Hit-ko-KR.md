@@ -36,7 +36,7 @@
 | `Fail` | `MissCount` + `Overloads` 합계 |
 | `Multipress` | 다중 입력 횟수 |
 
-## 히트 마진 태그 (Hit Margin Tags)
+## 판정 태그
 
 이 태그들은 Overlayer에서 각 판정을 텍스트로 표시하며, 텍스트 스크립트에서 난이도별 현재 판정을 표시할 수 있습니다.
 
@@ -54,7 +54,7 @@
 | `SHitRaw(int, string)` | enum 값 엄격 판정 문자열 |
 | `CHitRaw(int, string)` | enum 값 현재 판정 문자열 |
 
-## 난이도 태그 (Difficulty Tags)
+## 난이도 태그
 
 | 태그 | 설명 |
 | ---------------------------- | ------------------- |
