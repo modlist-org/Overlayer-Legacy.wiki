@@ -43,7 +43,7 @@ The **Extra Menu** provides additional interface and behavior settings for the m
 | **Allow Beta Version** | Allows beta versions to be included in automatic updates. |
 | **Tooltip** | Enables tooltip display within the interface. |
 | **Legacy Theme** | Uses the default Unity **ImGUI** interface style instead of the custom theme. |
-| **Show True Auto Judgment** | Displays the actual judgment results when using Auto. |
+| **Show True Auto Judgment** | Patches the game so the Error Meter still displays judgment while Auto Play is active. |
 | **Auto Pivot** | Automatically adjusts pivot settings where applicable. |
 | **MovingMan Editor** | Enables the **MovingMan** editor interface. |
 | **ColorRange Editor** | Enables the **ColorRange** editor interface. |
