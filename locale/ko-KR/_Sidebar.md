@@ -18,6 +18,7 @@
 - [기본 화면](Main-UI-ko-KR)
 - [텍스트 설정](Text-Config-ko-KR)
 
-# Tags
+# 태그
 * [태그 개요](Tags-ko-KR)
+## 태그 목록
 * [판정 태그](Tags-Hit-ko-KR)
