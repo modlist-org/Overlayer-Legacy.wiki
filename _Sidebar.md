@@ -13,9 +13,9 @@
   </tr>
 </table>
 
-# Overlayer(Home)
+# [Overlayer](Home)
 * [Main UI](Main-UI)
 * [Text Config](Text-Config)
 
-# Tags(Tags)
+# [Tags](Tags)
 * [Hit Tags](Tags-Hit)
