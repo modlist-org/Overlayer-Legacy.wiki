@@ -2,12 +2,12 @@
   <tr>
     <td align="center">
       <a href="Home-en-US">
-        <img src="https://raw.githubusercontent.com/hampusborgos/country-flags/main/svg/us.svg" width="56" height="56" />
+        <img src="https://raw.githubusercontent.com/hampusborgos/country-flags/main/svg/us.svg" width="42" height="42" />
       </a>
     </td>
     <td align="center">
       <a href="Home-ko-KR">
-        <img src="https://raw.githubusercontent.com/hampusborgos/country-flags/main/svg/kr.svg" width="56" height="56" />
+        <img src="https://raw.githubusercontent.com/hampusborgos/country-flags/main/svg/kr.svg" width="42" height="42" />
       </a>
     </td>
   </tr>
