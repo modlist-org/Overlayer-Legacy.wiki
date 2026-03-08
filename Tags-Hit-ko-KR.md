@@ -1,0 +1,73 @@
+# 판정 태그
+
+> 이 문서는 `Hit` 클래스의 모든 태그를 나열합니다.
+
+> [!NOTE]
+> **O (Official)**로 시작하는 태그는 게임 내부 판정 데이터(`scrMistakesManager`)에서 직접 읽어오며, **실제 게임 판정**을 나타냅니다.
+> **C (Current), S (Strict), N (Normal), L (Lenient)** 태그는 **Overlayer에서 계산**됩니다.
+
+> [!TIP]
+> 정확한 게임 판정을 표시하려면 **공식 (O)** 태그 사용을 권장합니다.
+> C, S, N, L 태그는 Overlayer에서 계산되므로 실제 게임 결과와 다를 수 있습니다.
+
+## 판정 카운트 개요
+
+| 판정 | O (공식) | C (현재) | S (엄격) | N (보통) | L (느슨) |
+|------|----------|----------|----------|----------|----------|
+| 너무 빠름!! | OTE | CTE | STE | NTE | LTE |
+| 빠름! | OVE | CVE | SVE | NVE | LVE |
+| 빠름 | OEP | CEP | SEP | NEP | LEP |
+| 정확 | OP | CP | SP | NP | LP |
+| 느림 | OLP | CLP | SLP | NLP | LLP |
+| 느림! | OVL | CVL | SVL | NVL | LVL |
+| 너무 느림!! | OTL | CTL | STL | NTL | LTL |
+| 빠름 합계 | OFast | CFast | SFast | NFast | LFast |
+| 느림 합계 | OSlow | CSlow | SSlow | NSlow | LSlow |
+| 빠름 + 느림 | OELP | CELP | SELP | NELP | LELP |
+| 빠름! + 느림! | OV | CV | SV | NV | LV |
+| 너무 빠름!! + 너무 느림!! | OT | CT | ST | NT | LT |
+
+> ~~OTL은 제가 가장 좋아하는 태그입니다. 좌절하는 이모티콘이 떠오르니까...~~
+
+| 태그 | 설명 |
+| ------------ | ---------------------------- |
+| `MissCount` | **놓침(FailMiss)** 횟수 |
+| `Overloads` | **과부하(FailOverload)** 횟수 |
+| `Fail` | `MissCount` + `Overloads` 합계 |
+| `Multipress` | 다중 입력 횟수 |
+
+## 히트 마진 태그 (Hit Margin Tags)
+
+이 태그들은 Overlayer에서 각 판정을 텍스트로 표시하며, 텍스트 스크립트에서 난이도별 현재 판정을 표시할 수 있습니다.
+
+| 태그 | 설명 |
+| ------------------- | ------------------- |
+| `LHit(int, string)` | 현지화된 느슨 판정 문자열 |
+| `NHit(int, string)` | 현지화된 보통 판정 문자열 |
+| `SHit(int, string)` | 현지화된 엄격 판정 문자열 |
+| `CHit(int, string)` | 현지화된 현재 판정 문자열 |
+
+| 태그 | 설명 |
+| ---------------------- | --------------------- |
+| `LHitRaw(int, string)` | enum 값 느슨 판정 문자열 |
+| `NHitRaw(int, string)` | enum 값 보통 판정 문자열 |
+| `SHitRaw(int, string)` | enum 값 엄격 판정 문자열 |
+| `CHitRaw(int, string)` | enum 값 현재 판정 문자열 |
+
+## 난이도 태그 (Difficulty Tags)
+
+| 태그 | 설명 |
+| ---------------------------- | ------------------- |
+| `Difficulty(int, string)` | 현지화된 현재 난이도 문자열 |
+| `DifficultyRaw(int, string)` | enum 값 현재 난이도 문자열 |
+
+> [!TIP]
+> 선택적 인자는 **판정 태그**와 **난이도 태그**에 적용됩니다:
+>
+> * `maxLength` **(int = -1)** – 반환 문자열 길이 제한
+> * `afterTrimStr` **(string = Extensions.DefaultTrimStr)** – 잘림 시 추가할 문자열
+>
+> 출력은 `string.Trim(maxLength, afterTrimStr)`를 사용하여 처리됩니다.
+
+> [!NOTE]
+> Non-Raw 태그는 `RDString.Get()`으로 번역 문자열을 반환하며, Raw 태그는 `ToString()`을 사용하여 enum 값을 직접 반환합니다.
