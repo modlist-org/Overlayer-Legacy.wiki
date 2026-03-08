@@ -4,82 +4,18 @@
 
 The core concept of Overlayer is a **tag-based text system**. Overlay text can contain special placeholders written in the `{Tag}` format. When the game is running, these tags are dynamically replaced with real-time game data.
 
-> [!IMPORTANT]
-> Only text inside `{}` is treated as a tag.
-> Everything outside of tags is rendered exactly as written.
+> Example:
+>
+> ```
+> Bpm: {CurBpm}
+> ```
+>
+> displays as
+>
+> ```
+> Bpm: 200
+> ```
 
-> [!NOTE]
-> If a tag does not exist or is not recognized, it will be displayed as plain text.  
-> Example: `{NotExist}` will appear exactly as `{NotExist}`.
-
-For example:
-
-```
-Bpm: {CurBpm}
-```
-
-When displayed in-game, this may appear as:
-
-```
-Bpm: 200
-```
-
-In this case, `{CurBpm}` is replaced with the current BPM value of the level. This tag-based system allows players to freely combine normal text and dynamic gameplay values in a single overlay line.
-
-> [!TIP]
-> You can freely mix text and tags.
-> Example: `Current BPM → {CurBpm}`
-
-## Tag Arguments
-
-Most tags support optional arguments that can be passed using the `:` syntax inside the tag.
-
-```
-{Tag:Argument}
-```
-
-This allows additional control over how the value is displayed.
-
-> [!CAUTION]
-> Arguments are interpreted differently depending on the tag.  
-> Using an unsupported argument may result in unexpected output.
-
-For most numeric tags, the argument is used to control **decimal precision** (how many digits appear after the decimal point).
-
-For example:
-
-```
-{Bpm:2}
-```
-
-This will display the BPM value with up to two decimal places.
-
-If the value contains more decimals than allowed, it will be **rounded accordingly**.
-
-Example internal value:
-
-```
-299.99999
-```
-
-Using:
-
-```
-{Bpm:0}
-```
-
-will display:
-
-```
-300
-```
-
-> [!NOTE]
-> Most numeric tags interpret the argument as **decimal precision**.
-> However, some special tags may use arguments differently.
-
-> [!TIP]
-> `{Tag:0}` is commonly used when you want a **clean integer value**.
 
 ---
 
