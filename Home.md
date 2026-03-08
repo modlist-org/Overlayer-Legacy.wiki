@@ -2,7 +2,7 @@
 
 **Overlayer** is a mod for ***A Dance of Fire and Ice*** that allows players to display in-game information on screen using customizable overlay text. The system is designed to give players full control over how gameplay data is presented while playing.
 
-The core concept of Overlayer is a **tag-based text system**. Overlay text can contain special placeholders written in the `{Tag}` format. When the game is running, these tags are dynamically replaced with real-time game data. Any part of the text that is not a tag is rendered exactly as written.
+The core concept of Overlayer is a **tag-based text system**. Overlay text can contain special placeholders written in the `{Tag}` format. When the game is running, these tags are dynamically replaced with real-time game data.
 
 > [!IMPORTANT]
 > Only text inside `{}` is treated as a tag.
