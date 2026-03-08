@@ -2,6 +2,10 @@
 
 In **Overlayer**, tags are the core mechanism that allows dynamic gameplay information to be displayed within overlay text. They act as placeholders in your text, which are replaced in real-time with actual game data while the game is running. This system gives players flexibility to mix static text with dynamic values.
 
+> [!IMPORTANT]
+> Some tags, such as `XAccuracy`, `Combo`, and other real-time gameplay stats, can only be used in **Playing Text**.  
+> Outside of gameplay, they will be displayed literally, e.g., `{XAccuracy}`.
+
 ## Tag Format
 
 All tags in Overlayer use the `{Tag}` format. Only text inside curly braces is treated as a tag; anything outside is displayed as-is.
