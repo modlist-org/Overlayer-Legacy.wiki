@@ -1,8 +1,6 @@
 # Main UI
 
-<p align="center">
 <img width="818" height="259" alt="Main UI" src="https://github.com/user-attachments/assets/005fd8a0-246d-469c-9549-f556f3d288bf" />
-</p>
 
 This section describes the configuration settings and text management tools available in the **Overlayer** interface.
 
@@ -12,7 +10,7 @@ Users can switch between language packs to localize the interface.
 
 | Option | Description |
 |---|---|
-| **Select Language** | Use the `<` and `>` buttons or the language selection box to switch between available languages. The selected language also displays its native name and the translators who contributed to that language pack. |
+| **Select Language** | Use the `<` and `>` buttons or the language selection box to switch between available languages.<br>The selected language also displays its native name and the translators who contributed to that language pack. |
 | **Reload Language Pack** | Reloads the current localization file without restarting the application. |
 
 > [!NOTE]
@@ -39,15 +37,15 @@ The **Extra Menu** provides additional interface and behavior settings for the m
 |---|---|
 | **Disable Logo** | Enables or disables the main logo displayed in the UI. |
 | **Change Font** | Allows the in-game font to be customized. |
-| **Auto Update** | Automatically downloads and installs updates when a new version is available. |
+| **Use Auto Update** | Automatically downloads and installs updates when a new version is available. |
 | **Allow Beta Version** | Allows beta versions to be included in automatic updates. |
-| **Tooltip** | Enables tooltip display within the interface. |
-| **Legacy Theme** | Uses the default Unity **ImGUI** interface style instead of the custom theme. |
-| **Show True Auto Judgment** | Patches the game so the Error Meter still displays judgment while Auto Play is active. |
-| **Auto Pivot** | Automatically adjusts pivot settings where applicable. |
-| **MovingMan Editor** | Enables the **MovingMan** editor interface. |
-| **ColorRange Editor** | Enables the **ColorRange** editor interface. |
-| **EasedValue Editor** | Enables the **EasedValue** editor interface. |
+| **Use Tooltip** | Enables tooltip display within the interface. |
+| **Use Legacy Theme** | Uses the default Unity **ImGUI** interface style instead of the custom theme. |
+| **Use Show True Auto Judgment** | Patches the game so the Error Meter still displays judgment while Auto Play is active. |
+| **Use Auto Pivot** | Automatically adjusts pivot settings where applicable. |
+| **Use MovingMan Editor** | Enables the **MovingMan** editor. |
+| **Use ColorRange Editor** | Enables the **ColorRange** editor. |
+| **Use EasedValue Editor** | Enables the **EasedValue** editor. |
 | **FPS Update Rate** | Controls how frequently the FPS display updates. |
 | **FrameTime Update Rate** | Controls how frequently the frame time display updates. |
 | **System Tag Update Rate** | Controls the update frequency of system tag information. |
@@ -90,7 +88,7 @@ Text entries can be reordered by **dragging the `-==-` handle** next to each ite
 | Platform | Description |
 |---|---|
 | **Discord** | Join the community for support, discussion, and updates. |
-| **GitHub** | Access the source code, report bugs, or contribute to the project. |
+| **GitHub** | Access the source code, report bugs, or contribute to the project. (You are here) |
 
 ## Version
 
