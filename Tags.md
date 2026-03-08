@@ -62,4 +62,4 @@ This allows passing multiple parameters at once, e.g., limiting string length an
 
 ## Summary
 
-Tags in Overlayer are placeholders written as `{Tag}` with optional arguments. This page explains **how the system works**; individual tag references are listed on their dedicated pages.
+Tags in Overlayer are placeholders written as {Tag}. Some tags support optional arguments to control how their value is displayed. This page explains **how the system works**; individual tag references are listed on their dedicated pages.
