@@ -38,7 +38,7 @@
 
 ## Hit Margin Tags
 
-These tags provide the textual representation of each hit margin in Overlayer and can be used in text scripts to display the current hit margin for each difficulty.
+These tags provide the textual representation of each hit margin in Overlayer and can be used to display the current hit margin for each difficulty.
 
 | Tag | Description |
 |-----|-------------|
