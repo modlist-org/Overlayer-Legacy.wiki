@@ -82,8 +82,10 @@ These fields support the internal text scripting system used by Overlayer.
 | **Reset** | Resets all settings to their default values. |
 | **Destroy** | Permanently deletes the text element. |
 
-> [!IMPORTANT]
-> **Destroy** immediately removes the text object from the scene.
+> [!CAUTION]
+> **Reset** restores all settings to their default values.  
+> **Destroy** permanently removes the text object from the scene and cannot be undone.  
+> Use these options carefully.
 
 # Advanced
 
