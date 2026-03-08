@@ -95,7 +95,7 @@
 
 # 고급
 
-<img width="543" height="586" alt="image" src="https://github.com/user-attachments/assets/5eab7bcf-b67f-4561-9f4f-91c29735537d" />
+<img width="543" height="584" alt="image" src="https://github.com/user-attachments/assets/2b411dd3-634a-4f77-a0ad-d1d9c5588099" />
 
 이미지에서 **빨간 박스로 표시된 영역**은 **고급 모드**에서만 표시되는 설정입니다.
 
