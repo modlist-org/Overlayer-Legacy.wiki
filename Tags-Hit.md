@@ -61,12 +61,5 @@ These tags provide the textual representation of each hit margin in Overlayer an
 | `Difficulty(int, string)` | Current difficulty as a localized string |
 | `DifficultyRaw(int, string)` | Current difficulty as the enum value string |
 
-> [!TIP]
-> The optional parameters apply to **Hit Margin Tags** and **Difficulty Tags**:
-> - `maxLength` **(int = -1)** – limits the length of the returned string  
-> - `afterTrimStr` **(string = Extensions.DefaultTrimStr)** – string appended if trimming occurs  
->
-> The tag output is processed using `string.Trim(maxLength, afterTrimStr)`.
-
 > [!NOTE]  
 > Non-raw tags use `RDString.Get()` for translation, while raw tags return the enum value directly using `ToString()`.
