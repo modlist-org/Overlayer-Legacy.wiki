@@ -10,7 +10,7 @@
 > For accurate display of in-game judgments, use **Official (O)** tags rather than C/S/N/L tags.  
 > C, S, N, L are calculated by Overlayer and may differ from actual game results.
 
-## Hit Counts Overview
+## Hit Counts
 
 | Judgment | O (Official) | C (Current) | S (Strict) | N (Normal) | L (Lenient) |
 |----------|--------------|------------|------------|------------|------------|
