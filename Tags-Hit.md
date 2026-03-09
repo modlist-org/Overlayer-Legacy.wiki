@@ -14,18 +14,18 @@
 
 | Judgment | O (Official) | C (Current) | S (Strict) | N (Normal) | L (Lenient) |
 |----------|--------------|------------|------------|------------|------------|
-| Too Early | OTE | CTE | STE | NTE | LTE |
-| Very Early | OVE | CVE | SVE | NVE | LVE |
-| Early Perfect | OEP | CEP | SEP | NEP | LEP |
-| Perfect | OP | CP | SP | NP | LP |
-| Late Perfect | OLP | CLP | SLP | NLP | LLP |
-| Very Late | OVL | CVL | SVL | NVL | LVL |
-| Too Late | OTL | CTL | STL | NTL | LTL |
-| Fast Sum | OFast | CFast | SFast | NFast | LFast |
-| Slow Sum | OSlow | CSlow | SSlow | NSlow | LSlow |
-| Early Perfect + Late Perfect | OELP | CELP | SELP | NELP | LELP |
-| Very Early + Very Late | OV | CV | SV | NV | LV |
-| Too Early + Too Late | OT | CT | ST | NT | LT |
+| Too Early | `OTE` | `CTE` | `STE` | `NTE` | `LTE` |
+| Very Early | `OVE` | `CVE` | `SVE` | `NVE` | `LVE` |
+| Early Perfect | `OEP` | `CEP` | `SEP` | `NEP` | `LEP` |
+| Perfect | `OP` | `CP` | `SP` | `NP` | `LP` |
+| Late Perfect | `OLP` | `CLP` | `SLP` | `NLP` | `LLP` |
+| Very Late | `OVL` | `CVL` | `SVL` | `NVL` | `LVL` |
+| Too Late | `OTL` | `CTL` | `STL` | `NTL` | `LTL` |
+| Fast Sum | `OFast` | `CFast` | `SFast` | `NFast` | `LFast` |
+| Slow Sum | `OSlow` | `CSlow` | `SSlow` | `NSlow` | `LSlow` |
+| Early Perfect + Late Perfect | `OELP` | `CELP` | `SELP` | `NELP` | `LELP` |
+| Very Early + Very Late | `OV` | `CV` | `SV` | `NV` | `LV` |
+| Too Early + Too Late | `OT` | `CT` | `ST` | `NT` | `LT` |
 
 > ~~OTL is my favorite tag. In Korea, it’s used as an emoticon representing someone in despair.~~
 
