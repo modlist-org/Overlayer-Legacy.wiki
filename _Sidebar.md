@@ -18,4 +18,5 @@
 * [Text Config](Text-Config)
 
 # [Tags](Tags)
-* [Hit Tags](Tags-Hit)
+* [Hit](Tags-Hit)
+* [Accuracy Stats](Tags-AccuracyStats)
