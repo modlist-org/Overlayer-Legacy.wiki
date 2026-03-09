@@ -4,6 +4,9 @@
 
 ## Combo
 
+In most rhythm games, a **combo** represents how long a player has continued without missing a note.  
+However, in Overlayer, the default **combo** specifically represents a **streak of accurate judgments**.
+
 | Tag | Description |
 |-----|-------------|
 | `Combo` | Current combo count |
@@ -108,6 +111,3 @@ These tags return the **maximum combo achieved for multiple margins**.
 ```
 {SpecialPlayMark:maxLength,afterTrimStr}
 ```
-
-> [!IMPORTANT]
-> `PP` requires **every tile to be Perfect**, while `FC+` only requires **no misses**.
