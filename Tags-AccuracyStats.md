@@ -1,10 +1,10 @@
-# AccuracyStats Tags
+# Accuracy Stats Tags
 
 > This document lists all tags from the AccuracyStats class.
 
 ## Overview
 
-The **AccuracyStats** tags report various types of accuracy values:
+The **Accuracy Stats** tags report various types of accuracy values:
 
 | Tag | Description |
 |-----|-------------|
