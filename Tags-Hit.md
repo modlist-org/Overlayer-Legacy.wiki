@@ -29,12 +29,12 @@
 
 > ~~OTL is my favorite tag. In Korea, it’s used as an emoticon representing someone in despair.~~
 
-| Tag | Description |
-|-----|-------------|
-| `MissCount` | Total number of **FailMiss** hits. |
-| `Overloads` | Total number of **FailOverload** hits. |
-| `Fail` | Sum of `MissCount` and `Overloads`. |
-| `Multipress` | Number of multipressed hits. |
+| Judgement | Tag |
+|-----------|-----|
+| Miss... | `MissCount` |
+| Overload... | `Overloads` |
+| Miss... + Overload... | `Fail` |
+| Multipress!! | `Multipress` |
 
 ## Hit Margin Tags
 
