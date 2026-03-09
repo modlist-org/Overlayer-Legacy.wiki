@@ -61,13 +61,5 @@
 | `Difficulty(int, string)` | 현지화된 현재 난이도 문자열 |
 | `DifficultyRaw(int, string)` | enum 값 현재 난이도 문자열 |
 
-> [!TIP]
-> 선택적 인자는 **판정 태그**와 **난이도 태그**에 적용됩니다:
->
-> * `maxLength` **(int = -1)** – 반환 문자열 길이 제한
-> * `afterTrimStr` **(string = Extensions.DefaultTrimStr)** – 잘림 시 추가할 문자열
->
-> 출력은 `string.Trim(maxLength, afterTrimStr)`를 사용하여 처리됩니다.
-
 > [!NOTE]
 > Non-Raw 태그는 `RDString.Get()`으로 번역 문자열을 반환하며, Raw 태그는 `ToString()`을 사용하여 enum 값을 직접 반환합니다.
