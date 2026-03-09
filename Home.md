@@ -24,8 +24,7 @@ Overlayer is designed to be flexible and highly customizable. In addition to def
 * **Font**
 * **Color**
 * **Size**
-* **position**
-* **Alignment**
+* **Position**
 * ...
 
 These settings allow users to style overlays according to their preferences.
