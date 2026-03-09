@@ -20,3 +20,4 @@
 # [태그](Tags-ko-KR)
 * [히트](Tags-Hit-ko-KR)
 * [정확도](Tags-AccuracyStats-ko-KR)
+* [콤보](Tags-ComboStats-ko-KR)
