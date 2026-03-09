@@ -14,18 +14,18 @@
 
 | 판정 | O (공식) | C (현재) | S (엄격) | N (보통) | L (느슨) |
 |------|----------|----------|----------|----------|----------|
-| 너무 빠름!! | OTE | CTE | STE | NTE | LTE |
-| 빠름! | OVE | CVE | SVE | NVE | LVE |
-| 빠름 | OEP | CEP | SEP | NEP | LEP |
-| 정확 | OP | CP | SP | NP | LP |
-| 느림 | OLP | CLP | SLP | NLP | LLP |
-| 느림! | OVL | CVL | SVL | NVL | LVL |
-| 너무 느림!! | OTL | CTL | STL | NTL | LTL |
-| 빠름 합계 | OFast | CFast | SFast | NFast | LFast |
-| 느림 합계 | OSlow | CSlow | SSlow | NSlow | LSlow |
-| 빠름 + 느림 | OELP | CELP | SELP | NELP | LELP |
-| 빠름! + 느림! | OV | CV | SV | NV | LV |
-| 너무 빠름!! + 너무 느림!! | OT | CT | ST | NT | LT |
+| 너무 빠름!! | `OTE` | `CTE` | `STE` | `NTE` | `LTE` |
+| 빠름! | `OVE` | `CVE` | `SVE` | `NVE` | `LVE` |
+| 빠름 | `OEP` | `CEP` | `SEP` | `NEP` | `LEP` |
+| 정확 | `OP` | `CP` | `SP` | `NP` | `LP` |
+| 느림 | `OLP` | `CLP` | `SLP` | `NLP` | `LLP` |
+| 느림! | `OVL` | `CVL` | `SVL` | `NVL` | `LVL` |
+| 느림!! | `OTL` | `CTL` | `STL` | `NTL` | `LTL` |
+| 빠름 합계 | `OFast` | `CFast` | `SFast` | `NFast` | `LFast` |
+| 느림 합계 | `OSlow` | `CSlow` | `SSlow` | `NSlow` | `LSlow` |
+| 빠름 + 느림 | `OELP` | `CELP` | `SELP` | `NELP` | `LELP` |
+| 빠름! + 느림! | `OV` | `CV` | `SV` | `NV` | `LV` |
+| 너무 빠름!! + 너무 느림!! | `OT` | `CT` | `ST` | `NT` | `LT` |
 
 > ~~OTL은 제가 가장 좋아하는 태그입니다. 좌절하는 이모티콘이 떠오르니까...~~
 
