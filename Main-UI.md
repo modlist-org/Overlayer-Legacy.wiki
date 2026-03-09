@@ -61,7 +61,7 @@ This section displays all created text objects and allows them to be managed dir
 |---|---|
 | **Enable / Disable** | Toggles whether the text object is active. Disabled texts remain in the list but are not displayed. |
 | **Edit (✏)** | Opens the text configuration editor for the selected entry. |
-| **Duplicate (⧉)** | Creates a copy of the selected text configuration. |
+| **Clone (⧉)** | Creates a copy of the selected text configuration. |
 | **Delete (✖)** | Removes the text. Holding **Shift** while clicking deletes it immediately without confirmation. |
 | **Text Name / Preview** | The list can display either the configured **text name** or a **preview of the displayed text**, depending on settings. |
 
