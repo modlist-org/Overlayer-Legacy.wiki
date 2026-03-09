@@ -64,6 +64,51 @@ This allows passing multiple parameters at once, e.g., limiting string length an
 > [!TIP]
 > Using `{Tag:0}` is a common way to force an integer display without decimals.
 
+### Frequently Used Tag Parameters
+
+Many tags support the following optional parameters.
+
+When a tag shows parameters like:
+
+```
+(int, string)
+```
+
+they correspond to the parameters listed below.
+
+| Parameter | Type | Default | Description |
+|-----------|------|---------|-------------|
+| `maxLength` | int | `-1` | Maximum length of the returned string. If the value is negative, no trimming is applied. |
+| `afterTrimStr` | string | `"..($LeftCount)"` | String appended to the result if it is trimmed. |
+
+These parameters are applied using:
+
+```
+string.Trim(maxLength, afterTrimStr)
+```
+
+Behavior:
+
+- If the returned string length is **greater than `maxLength`**, it will be trimmed.
+- The value of `afterTrimStr` will then be **appended to the trimmed result**.
+- If `maxLength` is **negative**, the string is returned **without modification**.
+
+> [!TIP]
+> `$LeftCount` inside `afterTrimStr` will be replaced with the **number of characters that were removed** during trimming.
+
+Example:
+
+```
+{TagName:2,...}
+```
+
+Example result:
+
+```
+Original value: "Perfect"
+Result: "Pe..."
+```
+
 ## Summary
 
 Tags in Overlayer are placeholders written as {Tag}. Some tags support optional arguments to control how their value is displayed. This page explains **how the system works**; individual tag references are listed on their dedicated pages.
