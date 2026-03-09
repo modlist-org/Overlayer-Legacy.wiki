@@ -16,4 +16,4 @@ The **AccuracyStats** tags report various types of accuracy values:
 | `AbsMaxXAccuracy` | Maximum weighted accuracy (%) ignoring checkpoints |
 
 > [!NOTE]
-> Accuracy is calculated directly as `double` in Overlayer rather than using the game's `scrController.mistakesManager.percentAcc` or `percentXAcc` floats, so minor differences may occur compared to in-game values.
+> Overlayer calculates accuracy values directly as `double` because the game's `scrController.mistakesManager` variables `percentAcc` and `percentXAcc` are `float`. This may cause minor differences compared to in-game values, but the calculation remains precise.
