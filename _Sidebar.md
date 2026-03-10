@@ -21,3 +21,4 @@
 * [Hit](Tags-Hit)
 * [Accuracy Stats](Tags-AccuracyStats)
 * [Combo Stats](Tags-ComboStats)
+* [Tile](Tags-Tile)
