@@ -20,4 +20,4 @@
 # [Tags](Tags)
 * [Hit](Tags-Hit)
 * [Accuracy Stats](Tags-AccuracyStats)
-* [Combo](Tags-ComboStats)
+* [Combo Stats](Tags-ComboStats)
