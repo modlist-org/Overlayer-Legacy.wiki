@@ -22,3 +22,4 @@
 * [Accuracy Stats](Tags-AccuracyStats)
 * [Combo Stats](Tags-ComboStats)
 * [Tile](Tags-Tile)
+* [Level](Tags-Level)
